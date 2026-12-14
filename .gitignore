@@ -1,0 +1,23 @@
+# Workspace-local inputs and generated data
+/private/
+/local/
+/runs/
+/outputs/
+/results/
+/configs/
+/artifacts/
+cst_half_config.json
+cst_cases.json
+*.cst
+*.mat
+*.sfo
+*.af
+*.step
+*.stp
+*.m~
+*.asv
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
